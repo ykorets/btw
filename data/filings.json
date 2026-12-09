@@ -1,10 +1,25 @@
 {
   "license": "CC BY 4.0",
   "cite_as": "Behind the Watt, behindthewatt.com, CC BY 4.0",
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "classification": "registry_record_not_btw_verified",
   "note": "Keyword-matched records as listed by agency registries, first seen by the BTW watchers. A filing is not verified equipment, capacity or operation.",
   "filings": [
+    {
+      "id": "ferc-elibrary:ferc-20261207-5273",
+      "source_id": "ferc-elibrary",
+      "agency": "FERC",
+      "title": "FERC ER27-522-000 12/07/2026: Motion to Intervene and Protest of the Data Center Coalition of PJM Interconnection, L.L.C.\u2019s proposed operational requirements for Large Co",
+      "name": null,
+      "record_no": null,
+      "registry_status": null,
+      "county": null,
+      "city": null,
+      "regulated_entity": null,
+      "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261207-5273",
+      "first_seen": "2026-12-08T22:31:05.614655+00:00",
+      "last_changed": "2026-12-08T22:31:05.614655+00:00"
+    },
     {
       "id": "tceq-permit-portal:186175",
       "source_id": "tceq-permit-portal",
@@ -2282,21 +2297,6 @@
       "city": "DENTON",
       "regulated_entity": "CORE SCIENTIFIC DATA CENTER SITE 1 AND 2 DENTON TEXAS",
       "url": "https://permit-search.tceq.texas.gov/?addnId=687354162025042",
-      "first_seen": "2026-10-27T23:56:05.321167+00:00",
-      "last_changed": "2026-10-27T23:56:05.321167+00:00"
-    },
-    {
-      "id": "tceq-permit-portal:179065",
-      "source_id": "tceq-permit-portal",
-      "agency": "TCEQ",
-      "title": "TEMPLE 5MW DATA CENTER \u2014 179065 (ISSUED PERMIT)",
-      "name": "TEMPLE 5MW DATA CENTER",
-      "record_no": "179065",
-      "registry_status": "ISSUED PERMIT",
-      "county": "BELL",
-      "city": "TEMPLE",
-      "regulated_entity": "TEMPLE 5MW DATA CENTER",
-      "url": "https://permit-search.tceq.texas.gov/?addnId=993307082025035",
       "first_seen": "2026-10-27T23:56:05.321167+00:00",
       "last_changed": "2026-10-27T23:56:05.321167+00:00"
     },
