@@ -1,10 +1,25 @@
 {
   "license": "CC BY 4.0",
   "cite_as": "Behind the Watt, behindthewatt.com, CC BY 4.0",
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "classification": "registry_record_not_btw_verified",
   "note": "Keyword-matched records as listed by agency registries, first seen by the BTW watchers. A filing is not verified equipment, capacity or operation.",
   "filings": [
+    {
+      "id": "ferc-elibrary:ferc-20261209-5021",
+      "source_id": "ferc-elibrary",
+      "agency": "FERC",
+      "title": "FERC ER27-522-000 12/09/2026: Comments of Loudoun Data Center Watch on public reporting of major transfers to backup power and PJM Interconnection, L.L.C.\u2019s 11/16/2026 fi",
+      "name": null,
+      "record_no": null,
+      "registry_status": null,
+      "county": null,
+      "city": null,
+      "regulated_entity": null,
+      "url": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261209-5021",
+      "first_seen": "2026-12-10T01:35:23.366625+00:00",
+      "last_changed": "2026-12-10T01:35:23.366625+00:00"
+    },
     {
       "id": "ferc-elibrary:ferc-20261207-5273",
       "source_id": "ferc-elibrary",
@@ -1427,21 +1442,6 @@
       "city": "RICHARDSON",
       "regulated_entity": "BANK OF AMERICA DATA CENTER",
       "url": "https://permit-search.tceq.texas.gov/?addnId=153581862008178",
-      "first_seen": "2026-10-27T23:56:05.321167+00:00",
-      "last_changed": "2026-10-27T23:56:05.321167+00:00"
-    },
-    {
-      "id": "tceq-permit-portal:82419",
-      "source_id": "tceq-permit-portal",
-      "agency": "TCEQ",
-      "title": "HPES AUSTIN DATA CENTER 2 \u2014 82419 (ISSUED PERMIT)",
-      "name": "HPES AUSTIN DATA CENTER 2",
-      "record_no": "82419",
-      "registry_status": "ISSUED PERMIT",
-      "county": "TRAVIS",
-      "city": "AUSTIN",
-      "regulated_entity": "AUSTIN DATA CENTER 2",
-      "url": "https://permit-search.tceq.texas.gov/?addnId=280348242007201",
       "first_seen": "2026-10-27T23:56:05.321167+00:00",
       "last_changed": "2026-10-27T23:56:05.321167+00:00"
     },
