@@ -1,10 +1,25 @@
 {
   "license": "CC BY 4.0",
   "cite_as": "Behind the Watt, behindthewatt.com, CC BY 4.0",
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "classification": "registry_record_not_btw_verified",
   "note": "Keyword-matched records as listed by agency registries, first seen by the BTW watchers. A filing is not verified equipment, capacity or operation.",
   "filings": [
+    {
+      "id": "tceq-permit-portal:178505",
+      "source_id": "tceq-permit-portal",
+      "agency": "TCEQ",
+      "title": "PCXAUS-33 ENERGY CENTER \u2014 178505 (ISSUED PERMIT)",
+      "name": "PCXAUS-33 ENERGY CENTER",
+      "record_no": "178505",
+      "registry_status": "ISSUED PERMIT",
+      "county": "BASTROP",
+      "city": "CEDAR CREEK",
+      "regulated_entity": "PCXAUS-33 ENERGY CENTER",
+      "url": "https://permit-search.tceq.texas.gov/?addnId=564445532024344",
+      "first_seen": "2026-12-24T17:50:29.180593+00:00",
+      "last_changed": "2026-12-24T17:50:29.180593+00:00"
+    },
     {
       "id": "tceq-permit-portal:PSDTX1738",
       "source_id": "tceq-permit-portal",
@@ -2987,21 +3002,6 @@
       "city": "NIXON",
       "regulated_entity": "UNION VALLEY ENERGY CENTER",
       "url": "https://permit-search.tceq.texas.gov/?addnId=868488972014175",
-      "first_seen": "2026-10-27T23:56:05.321167+00:00",
-      "last_changed": "2026-10-27T23:56:05.321167+00:00"
-    },
-    {
-      "id": "tceq-permit-portal:1190",
-      "source_id": "tceq-permit-portal",
-      "agency": "TCEQ",
-      "title": "SHELL TECHNOLOGY CENTER HOUSTON \u2014 1190 (ISSUED PERMIT)",
-      "name": "SHELL TECHNOLOGY CENTER HOUSTON",
-      "record_no": "1190",
-      "registry_status": "ISSUED PERMIT",
-      "county": "HARRIS",
-      "city": "HOUSTON",
-      "regulated_entity": "SHELL TECHNOLOGY CENTER HOUSTON",
-      "url": "https://permit-search.tceq.texas.gov/?addnId=164045502002159",
       "first_seen": "2026-10-27T23:56:05.321167+00:00",
       "last_changed": "2026-10-27T23:56:05.321167+00:00"
     }
