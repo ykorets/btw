@@ -1,10 +1,40 @@
 {
   "license": "CC BY 4.0",
   "cite_as": "Behind the Watt, behindthewatt.com, CC BY 4.0",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "classification": "registry_record_not_btw_verified",
   "note": "Keyword-matched records as listed by agency registries, first seen by the BTW watchers. A filing is not verified equipment, capacity or operation.",
   "filings": [
+    {
+      "id": "tceq-permit-portal:186317",
+      "source_id": "tceq-permit-portal",
+      "agency": "TCEQ",
+      "title": "STREAM DATA CENTERS - DFWF \u2014 186317 (NEW APPLICATION)",
+      "name": "STREAM DATA CENTERS - DFWF",
+      "record_no": "186317",
+      "registry_status": "NEW APPLICATION",
+      "county": "YOUNG",
+      "city": "GRAHAM",
+      "regulated_entity": "STREAM DATA CENTERS - DFWF",
+      "url": "https://permit-search.tceq.texas.gov/?addnId=505490402026362",
+      "first_seen": "2026-12-29T18:59:33.232651+00:00",
+      "last_changed": "2026-12-29T18:59:33.232651+00:00"
+    },
+    {
+      "id": "tceq-permit-portal:186316",
+      "source_id": "tceq-permit-portal",
+      "agency": "TCEQ",
+      "title": "MAFA DATA CENTER \u2014 186316 (NEW APPLICATION)",
+      "name": "MAFA DATA CENTER",
+      "record_no": "186316",
+      "registry_status": "NEW APPLICATION",
+      "county": "MARTIN",
+      "city": "MIDLAND",
+      "regulated_entity": "MAFA DATA CENTER",
+      "url": "https://permit-search.tceq.texas.gov/?addnId=782490242026362",
+      "first_seen": "2026-12-29T18:59:33.232651+00:00",
+      "last_changed": "2026-12-29T18:59:33.232651+00:00"
+    },
     {
       "id": "tceq-permit-portal:178505",
       "source_id": "tceq-permit-portal",
@@ -2972,36 +3002,6 @@
       "city": "ABBOTT",
       "regulated_entity": "SHAWNEE ENERGY CENTER",
       "url": "https://permit-search.tceq.texas.gov/?addnId=369504292014309",
-      "first_seen": "2026-10-27T23:56:05.321167+00:00",
-      "last_changed": "2026-10-27T23:56:05.321167+00:00"
-    },
-    {
-      "id": "tceq-permit-portal:122663",
-      "source_id": "tceq-permit-portal",
-      "agency": "TCEQ",
-      "title": "HONEYWELL HOUSTON TECHNOLOGY CENTER \u2014 122663 (ISSUED PERMIT)",
-      "name": "HONEYWELL HOUSTON TECHNOLOGY CENTER",
-      "record_no": "122663",
-      "registry_status": "ISSUED PERMIT",
-      "county": "HARRIS",
-      "city": "HOUSTON",
-      "regulated_entity": "HONEYWELL HOUSTON TECHNOLOGY CENTER",
-      "url": "https://permit-search.tceq.texas.gov/?addnId=296365432014226",
-      "first_seen": "2026-10-27T23:56:05.321167+00:00",
-      "last_changed": "2026-10-27T23:56:05.321167+00:00"
-    },
-    {
-      "id": "tceq-permit-portal:120973",
-      "source_id": "tceq-permit-portal",
-      "agency": "TCEQ",
-      "title": "UNION VALLEY ENERGY CENTER \u2014 120973 (ISSUED PERMIT)",
-      "name": "UNION VALLEY ENERGY CENTER",
-      "record_no": "120973",
-      "registry_status": "ISSUED PERMIT",
-      "county": "WILSON",
-      "city": "NIXON",
-      "regulated_entity": "UNION VALLEY ENERGY CENTER",
-      "url": "https://permit-search.tceq.texas.gov/?addnId=868488972014175",
       "first_seen": "2026-10-27T23:56:05.321167+00:00",
       "last_changed": "2026-10-27T23:56:05.321167+00:00"
     }
