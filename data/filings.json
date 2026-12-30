@@ -1,10 +1,40 @@
 {
   "license": "CC BY 4.0",
   "cite_as": "Behind the Watt, behindthewatt.com, CC BY 4.0",
-  "generated": "2026-12-29",
+  "generated": "2026-12-30",
   "classification": "registry_record_not_btw_verified",
   "note": "Keyword-matched records as listed by agency registries, first seen by the BTW watchers. A filing is not verified equipment, capacity or operation.",
   "filings": [
+    {
+      "id": "tceq-permit-portal:186339",
+      "source_id": "tceq-permit-portal",
+      "agency": "TCEQ",
+      "title": "2100 HOLFORD ROAD DATA CENTER \u2014 186339 (NEW APPLICATION)",
+      "name": "2100 HOLFORD ROAD DATA CENTER",
+      "record_no": "186339",
+      "registry_status": "NEW APPLICATION",
+      "county": "DALLAS",
+      "city": "GARLAND",
+      "regulated_entity": "2100 HOLFORD ROAD DATA CENTER",
+      "url": "https://permit-search.tceq.texas.gov/?addnId=739534912026363",
+      "first_seen": "2026-12-30T18:35:15.093349+00:00",
+      "last_changed": "2026-12-30T18:35:15.093349+00:00"
+    },
+    {
+      "id": "tceq-permit-portal:186338",
+      "source_id": "tceq-permit-portal",
+      "agency": "TCEQ",
+      "title": "CANYON WREN ENERGY CENTER \u2014 186338 (NEW APPLICATION)",
+      "name": "CANYON WREN ENERGY CENTER",
+      "record_no": "186338",
+      "registry_status": "NEW APPLICATION",
+      "county": "ECTOR",
+      "city": "ODESSA",
+      "regulated_entity": "CANYON WREN ENERGY CENTER",
+      "url": "https://permit-search.tceq.texas.gov/?addnId=364530232026363",
+      "first_seen": "2026-12-30T18:35:15.093349+00:00",
+      "last_changed": "2026-12-30T18:35:15.093349+00:00"
+    },
     {
       "id": "tceq-permit-portal:186317",
       "source_id": "tceq-permit-portal",
@@ -264,16 +294,16 @@
       "id": "tceq-permit-portal:186233",
       "source_id": "tceq-permit-portal",
       "agency": "TCEQ",
-      "title": "TRAIL BLAZER ENERGY CENTER SWEETWATER \u2014 186233 (NEW APPLICATION)",
+      "title": "TRAIL BLAZER ENERGY CENTER SWEETWATER \u2014 186233 (ISSUED PERMIT)",
       "name": "TRAIL BLAZER ENERGY CENTER SWEETWATER",
       "record_no": "186233",
-      "registry_status": "NEW APPLICATION",
+      "registry_status": "ISSUED PERMIT",
       "county": "NOLAN",
       "city": "SWEETWATER",
       "regulated_entity": "TRAIL BLAZER ENERGY CENTER SWEETWATER",
       "url": "https://permit-search.tceq.texas.gov/?addnId=371465992026344",
       "first_seen": "2026-12-21T20:22:32.238848+00:00",
-      "last_changed": "2026-12-21T20:22:32.238848+00:00"
+      "last_changed": "2026-12-30T18:35:15.093349+00:00"
     },
     {
       "id": "tceq-permit-portal:186210",
@@ -2972,36 +3002,6 @@
       "city": "ROANOKE",
       "regulated_entity": "ALLIANCE TECH CENTER SOUTH",
       "url": "https://permit-search.tceq.texas.gov/?addnId=517520052014338",
-      "first_seen": "2026-10-27T23:56:05.321167+00:00",
-      "last_changed": "2026-10-27T23:56:05.321167+00:00"
-    },
-    {
-      "id": "tceq-permit-portal:126153",
-      "source_id": "tceq-permit-portal",
-      "agency": "TCEQ",
-      "title": "ALLIANCE TECH CENTER NORTH \u2014 126153 (ISSUED PERMIT)",
-      "name": "ALLIANCE TECH CENTER NORTH",
-      "record_no": "126153",
-      "registry_status": "ISSUED PERMIT",
-      "county": "DENTON",
-      "city": "ROANOKE",
-      "regulated_entity": "ALLIANCE TECH CENTER NORTH",
-      "url": "https://permit-search.tceq.texas.gov/?addnId=659514762014338",
-      "first_seen": "2026-10-27T23:56:05.321167+00:00",
-      "last_changed": "2026-10-27T23:56:05.321167+00:00"
-    },
-    {
-      "id": "tceq-permit-portal:124811",
-      "source_id": "tceq-permit-portal",
-      "agency": "TCEQ",
-      "title": "SHAWNEE ENERGY CENTER \u2014 124811 (ISSUED PERMIT)",
-      "name": "SHAWNEE ENERGY CENTER",
-      "record_no": "124811",
-      "registry_status": "ISSUED PERMIT",
-      "county": "HILL",
-      "city": "ABBOTT",
-      "regulated_entity": "SHAWNEE ENERGY CENTER",
-      "url": "https://permit-search.tceq.texas.gov/?addnId=369504292014309",
       "first_seen": "2026-10-27T23:56:05.321167+00:00",
       "last_changed": "2026-10-27T23:56:05.321167+00:00"
     }
